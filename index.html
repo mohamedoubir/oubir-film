@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>oubir films</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="responsie1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="script.js"></script>
+</head>
+<body>
+<div id="mobile-sidebar" class="mobile-sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">&times;</button>
+    <nav class="mobile-nav-links">
+        <form>
+            <input type="search" id="search"placeholder="search">
+            <button type="submit">search</button>
+        </form>
+        <a href="index.html" onclick="toggleSidebar()">Accueil</a>
+        <a href="#Films-Populaires" onclick="toggleSidebar()">Films Populaires</a>
+        <a href="#Catégories" onclick="toggleSidebar()">Catégories</a>
+        <a href="#Statistiques" onclick="toggleSidebar()">Statistiques</a>
+        <a href="#Nouvelle-stories" onclick="toggleSidebar()">Nouvelle-stories</a>
+        <a href="#Témoignages" onclick="toggleSidebar()">Témoignages</a>
+        <a href="login.html" onclick="toggleSidebar()">LOGIN</a>
+        <a href="register.html" onclick="toggleSidebar()">REGISTER</a>
+        <a href="dashboard.html" onclick="toggleSidebar()">Dashboard</a>
+    </nav>
+</div>
+
+<header id="header">
+    <div class="logo">
+        <a href="#"><img src="./img/gemini-svg.svg" alt="Logo" height="35px"></a>
+    </div>
+    <nav class="menu-navigation">
+        <a href="#Films-Populaires">Films Populaires</a>
+        <a href="#Catégories">Catégories</a>
+        <a href="#Statistiques">Statistiques</a>
+        <a href="#Nouvelle-stories">Nouvelle stories</a>
+        <a href="#Témoignages">Témoignages</a>
+        <form>
+            <input type="search" id="search"placeholder="search" style="outline: none; padding: 4PX 10px 4px ; background-color: black;border-radius: 10px; border: none;color: white;">
+            <button type="submit" style="background-color: black; color: white; border: none;border-radius: 10px;padding: 4PX 10px 4px">search</button>
+        </form>
+    </nav>
+
+    <div class="login_register">
+        <a href="login.html">LOGIN</a>
+        <a href="register.html">REGISTER</a>
+        <a href="dashboard.html">Dashboard</a>
+    </div>
+    <button class="menu-toggle-btn" onclick="toggleSidebar()" aria-label="Open Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+    <div id="hero">
+        <h1>Black Panther</h1>
+        <p>
+            <span>Black Panther (2018)</span>, directed by Ryan Coogler, follows T'Challa (played by Chadwick Boseman) as he 
+            returns home to the isolated, technologically advanced African nation of Wakanda to take his rightful place as king 
+            following his father's death. His reign is quickly challenged by a powerful outsider named Erik Killmonger (Michael B. Jordan),
+            putting the fate of Wakanda and the entire world at risk. The film was a massive critical and commercial success, grossing over
+            $1.3 billion worldwide and breaking ground as 
+            the first superhero movie to receive an Academy Award nomination for Best Picture.
+        </p>
+        <div class="btn-f">
+            <button class="btn"><a href="#">Découvrir</a></button>
+            <button class="btn"><a href="#Films-Populaires">Voir les Films</a></button>
+        </div>
+    </div>
+        
+    <div>
+        <h2 class="H2">Films Populaires</h2>
+        <div id="Films-Populaires">
+        
+            <div class="item">
+                <img src="./img/avatar.webp" alt="" width="100%" height="250px">
+                <div class="text">
+                    <h3>NOM : AVATAR</h3>
+                    <P>GENRE : Science-fiction, Action, Aventure</P>
+                    <h4>NOTE : 4,3 / 5</h4>
+                </div>
+                <a href="DEC.html">VOIR PLUS</a>
+            </div>
+            <div class="item">
+                <img src="./img/endgame.webp" alt="" width="100%" height="250px">
+                <div class="text">
+                    <h3>NOM : END GAME</h3>
+                    <P>GENRE : Action, Science-fiction, Fantastique</P>
+                    <h4>NOTE : 4,5 / 5</h4>
+                </div>
+                <a href="DEC.html">VOIR PLUS</a>
+            </div>
+            <div class="item">
+                <img src="./img/INTERS.jfif" alt="" width="100%" height="250px">
+                <div class="text">
+                    <h3>NOM : INTERSTELLAR</h3>
+                    <P>GENRE : Science-fiction, Drame, Aventure</P>
+                    <h4>NOTE : 4,5 / 5</h4>
+
+                </div>
+                <a href="DEC.html">VOIR PLUS</a>
+            </div>
+            <div class="item">
+                <img src="./img/LION.jfif" alt="" width="100%" height="250px">
+                <div class="text">
+                    <h3>NOM : THE LION KING</h3>
+                    <P>GENRE : Animation, Drame, Familial</P>
+                    <h4>NOTE : 4,7 / 5</h4>
+                </div>
+                <a href="DEC.html">VOIR PLUS</a>
+            </div>
+            <div class="item">
+                <img src="./img/TITANIC.webp" alt="" width="100%" height="250px">
+                <div class="text">
+                    <h3>NOM : TITANIC</h3>
+                    <P>GENRE : Drame, Romance, Historique</P>
+                    <h4>NOTE : 4,6 / 5</h4>
+                </div>
+                <a href="DEC.html">VOIR PLUS</a>
+            </div>
+            <div class="item">
+                <img src="./img/zotopie.webp" alt="" width="100%" height="250px">
+                <div class="text">
+                    <h3>NOM : ZOTOOPIE</h3>
+                    <P>GENRE : Animation, Comédie, Policier / Aventure</P>
+                    <h4>NOTE : 4,2 / 5</h4>
+                </div>
+                <a href="DEC.html">VOIR PLUS</a>
+            </div>
+        </div>
+    </div>
+    <div>
+        <h2 class="H2">Catégories </h2>
+        <div id="Catégories">
+            <div class="categorie">
+                <img src="./img/fantasy.jpg" alt="" width="100%" height="200px">
+                <h2>Sci-Fi, Fantasy & Comedy</h2>
+            </div>
+            <div class="categorie">
+                <img src="./img/adventure.jpg" alt="" width="100%" height="200px">
+                <h2>Action & Adventure</h2>
+            </div>
+            <div class="categorie">
+                <img src="./img/drama-rommance.jpg" alt="" width="100%" height="200px">
+                <h2>Drama& <br>Romance</h2>
+            </div>
+            <div class="categorie">
+                <img src="./img/horor-mystery.jpg" alt="" width="100%" height="200px">
+                <h2>Thriller, Horror & Mystery</h2>
+            </div>
+            </div>
+        </div>
+    </div>
+    <div class="UI">
+        <h2 class="H2">Nouvelle stories</h2>
+        <div id="Nouvelle-stories">
+        
+            <div class="item-nf">
+                <img src="./img/Sinners.jpg" alt="" width="100%" height="250px">
+                <div class="text">
+                    <h3>NOM : Sinners</h3>
+                    <P>DATE : 2025</P>
+                </div>
+                <a href="DEC.html">ouvrir</a>
+            </div>
+            <div class="item-nf">
+                <img src="./img/The-Death-of-Robin-Hood.jpg" alt="" width="100%" height="250px">
+                <div class="text">
+                    <h3>NOM : Death of Robin Hood</h3>
+                    <P>DATE : 2026</P>
+
+                </div>
+                <a href="DEC.html">ouvrir</a>
+            </div>
+            <div class="item-nf">
+                <img src="./img/Superman.jpg" alt="" width="100%" height="250px">
+                <div class="text">
+                    <h3>NOM : Superman</h3>
+                    <P>DATE : 2025</P>
+
+                </div>
+                <a href="DEC.html">ouvrir</a>
+            </div>
+            <div class="item-nf">
+                <img src="./img/The-Odyssey.jpg" alt="" width="100%" height="250px">
+                <div class="text">
+                    <h3>NOM : The Odyssey</h3>
+                    <P>DATE : 2026</P>
+
+                </div>
+                <a href="DEC.html">ouvrir</a>
+            </div>
+        </div>
+    </div>
+    <div>
+        <h2 class="H2">Statistiques</h2>
+        <div id="Statistiques">
+            <div class="static">
+                 <h2>Nombre de films</h2>
+                 <span>30</span>
+            </div>
+            <div class="static">
+                 <h2>Nombre de catégories</h2>
+                 <span>6</span>
+            </div>
+            <div class="static">
+                 <h2>Nombre d'utilisateurs</h2>
+                 <span>+ 1200</span>
+            </div>
+            <div class="static">
+                 <h2>Nombre d'avis</h2>
+                 <span>4</span>
+            </div>
+        </div>
+    </div>
+    <div>
+        <h2 class="H2">Témoignages</h2>
+        <div id="Témoignages">
+            <div class="temoin">
+                <img src="./img/P1.png" alt="">
+                <h2>ANDRY LOL</h2>
+                <p>this a best platfom movies i have even seen , thank you and all persons makes this beautuful website </p>
+                <span>
+                    <i class="fa-solid fa-star" style="color: white;"></i>
+                    <i class="fa-solid fa-star" style="color: white;"></i>
+                    <i class="fa-solid fa-star" style="color: white;"></i>
+                    <i class="fa-solid fa-star" style="color: white;"></i>
+                    <i class="fa-solid fa-star" style="color: white;"></i>
+                </span>
+            </div>
+            <div class="temoin">
+                <img src="./img/P2.jfif" alt="">
+                <h2>KATRINA MILO</h2>
+                <p>WEEL i can't believe this website i can watch movies series and all i advice you to use it</p>
+                <span>
+                    <i class="fa-solid fa-star" style="color: white;"></i>
+                    <i class="fa-solid fa-star" style="color: white;"></i>
+                    <i class="fa-solid fa-star" style="color: white;"></i>
+                    <i class="fa-solid fa-star" style="color: white;"></i>
+                </span>
+            </div>
+        </div>
+    </div>
+    <div id="footer">
+        <img src="./img/gemini-svg.svg" alt="" width="150PX" >
+        <div>
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="#Films-Populaires">Films-Populaires</a></li>
+                <li><a href="#Catégories">categorie</a></li>
+            </ul>
+        </div>
+        <div>
+            <ul>
+                <li><a href="#Nouvelle-stories">Nouvelle-stories</a></li>
+                <li><a href="#Statistiques">Statistiques</a></li>
+                <li><a href="#Témoignages">Témoignages</a></li>
+            </ul>
+        </div>
+        <p>all copyright reserved &copy 2026; (oubir)</p>
+    </div>
+    
+</body>
+</html>

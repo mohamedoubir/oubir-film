@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oubir Films - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+    <div class="dashboard-layout">
+        
+        <aside class="sidebar-admin">
+            <div class="logo">
+                <a href="#"><img src="./img/gemini-svg.svg" alt="Logo" height="35px"></a>
+            </div>
+            <nav class="nav-admin">
+                <a href="#" class="active"><i class="fa-solid fa-chart-line"></i> Vue d'ensemble</a>
+                <a href="index.html"><i class="fa-solid fa-eye"></i> Voir le Site</a>
+                <a href="#movies"><i class="fa-solid fa-film"></i> Gérer les Films</a>
+                <a href="#users"><i class="fa-solid fa-users"></i> Utilisateurs</a>
+                <a href="#settings"><i class="fa-solid fa-sliders"></i> Configuration</a>
+            </nav>
+        </aside>
+
+        <main class="main-dash">
+            
+            <header class="panel-header">
+                <div>
+                    <h2 style="font-family: Georgia, serif; color: white;">Tableau de Bord</h2>
+                    <p style="color: #8a8d98; font-size: 0.9rem;">espace de gestion</p>
+                </div>
+                <div class="search-box-admin">
+                    <i class="fa-solid fa-magnifying-glass" style="color: #8a8d98;"></i>
+                    <input type="text" placeholder="Rechercher un film, un membre...">
+                </div>
+            </header>
+
+            <section id="Statistiques" style="margin: 0; padding: 0;">
+                <div class="static">
+                    <h2><i class="fa-solid fa-video"></i> Films Actifs</h2>
+                    <span>30</span>
+                </div>
+                <div class="static">
+                    <h2><i class="fa-solid fa-tags"></i> Catégories</h2>
+                    <span>6</span>
+                </div>
+                <div class="static">
+                    <h2><i class="fa-solid fa-user-plus"></i> Utilisateurs</h2>
+                    <span>+1200</span>
+                </div>
+                <div class="static">
+                    <h2><i class="fa-solid fa-star"></i> Avis Reçus</h2>
+                    <span>4</span>
+                </div>
+            </section>
+
+            <section class="table-section">
+                <h3 style="font-family: Georgia, serif; font-size: 1.4rem; color: white;">Nouvelle stories</h3>
+                <div class="table-container">
+                    <table>
+                        <thead class="t">
+                            <tr>
+                                <th>Affiche</th>
+                                <th>Nom du Film</th>
+                                <th>Genre / Catégorie</th>
+                                <th>Note</th>
+                                <th>Statut</th>
+                            </tr>
+                        </thead>
+                        <tbody class="t">
+                            <tr>
+                                <td><img src="./img/avatar.webp" alt="" width="45px" height="60px" style="background-size: cover; border-radius: 4px;"></td>
+                                <td style="font-weight: bold;">AVATAR</td>
+                                <td>Sci-Fi, Fantasy & Comedy</td>
+                                <td style="color: #ffb703;"><i class="fa-solid fa-star"></i> 4.3</td>
+                                <td><span class="status-badge publi">Publié</span></td>
+                            </tr>
+                            <tr>
+                                <td><img src="./img/endgame.webp" alt="" width="45px" height="60px" style="background-size: cover; border-radius: 4px;"></td>
+                                <td style="font-weight: bold;">END GAME</td>
+                                <td>Action & Adventure</td>
+                                <td style="color: #ffb703;"><i class="fa-solid fa-star"></i> 4.5</td>
+                                <td><span class="status-badge publi">Publié</span></td>
+                            </tr>
+                            <tr>
+                                <td><img src="./img/Sinners.jpg" alt="" width="45px" height="60px" style="background-size: cover; border-radius: 4px;"></td>
+                                <td style="font-weight: bold;">Sinners</td>
+                                <td>Thriller, Horror & Mystery</td>
+                                <td style="color: #ffb703;"><i class="fa-solid fa-star"></i> --</td>
+                                <td><span class="status-badge broui">Brouillon (2025)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forgot password</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="script.js"></script>
+</head>
+<body>
+<div id="mobile-sidebar" class="mobile-sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">&times;</button>
+    <nav class="mobile-nav-links">
+        <a href="index.html" onclick="toggleSidebar()">Accueil</a>
+        <a href="index.html #Films-Populaires" onclick="toggleSidebar()">Films Populaires</a>
+        <a href="index.html #Catégories" onclick="toggleSidebar()">Catégories</a>
+        <a href="index.html #Statistiques" onclick="toggleSidebar()">Statistiques</a>
+        <a href="index.html #Nouvelle-stories" onclick="toggleSidebar()">Nouvelle-stories</a>
+        <a href="index.html #Témoignages" onclick="toggleSidebar()">Témoignages</a>
+        <a href="register.html" onclick="toggleSidebar()">REGISTER</a>
+        <a href="login.html" onclick="toggleSidebar()">REGISTER</a>
+        <a href="dashboard.html" onclick="toggleSidebar()">Dashboard</a>
+    </nav>
+</div>
+
+<header id="header">
+    <div class="logo">
+        <a href="#"><img src="./img/gemini-svg.svg" alt="Logo" height="35px"></a>
+    </div>
+    <nav class="menu-navigation">
+        <a href="index.html #Films-Populaires">Films Populaires</a>
+        <a href="index.html #Catégories">Catégories</a>
+        <a href="index.html #Statistiques">Statistiques</a>
+        <a href="index.html #Nouvelle-stories">Nouvelle stories</a>
+        <a href="index.html #Témoignages">Témoignages</a>
+        
+    </nav>
+
+    <div class="login_register">
+        <a href="register.html">REGISTER</a>
+        <a href="dashboard.html">Dashboard</a>
+    </div>
+    <button class="menu-toggle-btn" onclick="toggleSidebar()" aria-label="Open Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+    <div id="containner">
+        <div class="cart-fo">
+            <h1>FORGOT</h1>
+            <i  class="fa-solid fa-check" style="color: rgb(255, 255, 255); font-size: 40px;"></i>
+            <form id="form">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="set your email">
+                <button type="submit" class="btno" style="margin-top: 20px;">cheek</button>
+            </form>
+            
+        </div>
+    </div>
+</body>
+</html>
